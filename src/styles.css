@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utilities */
+.container-std { @apply max-w-6xl mx-auto px-4; }
+.card { @apply bg-white border rounded-2xl p-4; }
+.btn { @apply rounded-xl px-5 py-3; }
+.btn-primary { @apply btn bg-gray-900 text-white; }
+.btn-outline { @apply btn border; }
+.link { @apply hover:underline; }
